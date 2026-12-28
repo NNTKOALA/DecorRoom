@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e228fac53225bdd47bfdd01c62fd61b6, type: 3}
+  m_Name: CozySofa01
+  m_EditorClassIdentifier: RoomDecor2D::RoomDecor2D.Data.StickerDefinition
+  image:
+    m_AssetGUID: fe4d660b6ad1f7d409de123ac7ae9211
+    m_SubObjectName: 
+    m_SubObjectType: 
+    m_SubObjectGUID: 
+    m_EditorAssetChanged: 0
+  mask:
+    visibleBounds:
+      serializedVersion: 2
+      x: -2.83
+      y: 0
+      width: 5.66
+      height: 5.66

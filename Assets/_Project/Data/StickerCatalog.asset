@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c26bd3f568cff64692acaddb49c241f, type: 3}
+  m_Name: StickerCatalog
+  m_EditorClassIdentifier: RoomDecor2D::RoomDecor2D.Data.StickerCatalog
+  stickers:
+  - {fileID: 11400000, guid: c97f15fb7a2571a4d8d3c85c514da9e2, type: 2}
+  - {fileID: 11400000, guid: e43a84c0e9eab6e408860fefb6b5268f, type: 2}
+  - {fileID: 11400000, guid: be72c0f1439de10449a9aa75dae26531, type: 2}
+  - {fileID: 11400000, guid: 747c6ab9451ccb54dade2a9b4c12f02e, type: 2}
+  - {fileID: 11400000, guid: 6a52365c165de6946b4234053f9fc649, type: 2}
+  - {fileID: 11400000, guid: faafd97719876ce478ee96ffb9659e0f, type: 2}
+  - {fileID: 11400000, guid: 6fe1030b117f7a841b543d44b471cc01, type: 2}
+  - {fileID: 11400000, guid: f2557310e4bc13f4fb1e6a2bb47cdab8, type: 2}
+  - {fileID: 11400000, guid: e6fa2edf75c6ab74f9760e1076bd9a03, type: 2}
+  - {fileID: 11400000, guid: 9cc6932609d6ebe4295a471fde5759e4, type: 2}

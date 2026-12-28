@@ -121,7 +121,7 @@ Khay dùng lại chính ảnh này, không có thumbnail riêng.
 
 ### 2.2. Background và dấu hiệu trên khay (4 ảnh)
 
-| Tên (đề xuất, xem A-01) | Kích thước (px) | Pivot | Atlas |
+| Tên (theo A-01) | Kích thước (px) | Pivot | Atlas |
 |---|---|---|---|
 | `bg_cozy_room_01.png` | 2048 × 2048 | Giữa ảnh | Không, để riêng |
 | `ui_tray_badge_video.png` | 96 × 96 | Giữa ảnh | `atl_ui_common` |
@@ -153,7 +153,9 @@ Nhóm R-3 không áp dụng cho bảng này.
 | Đang tải (AC-53) | Vòng tải ở giữa ô, xoay chậm, không có hình sticker |
 | Lỗi (AC-54) | Biểu tượng tải lại ở giữa ô, đứng yên. Gợi ý rằng chạm vào sẽ tải lại (AC-57) |
 
-Ba dấu hiệu khác nhau cả về hình lẫn màu, không chỉ dựa vào màu. Không dùng đỏ gắt hay hình gây lo lắng. Trường hợp vừa khóa vừa chưa có ảnh: xem A-02.
+Ba dấu hiệu khác nhau cả về hình lẫn màu, không chỉ dựa vào màu. Không dùng đỏ gắt hay hình gây lo lắng.
+
+Sticker vừa khóa vừa đang tải hoặc lỗi chỉ hiện đang tải hoặc lỗi. Ảnh tải xong mới hiện huy hiệu video (A-02).
 
 ### 2.4. Atlas và import
 
@@ -307,21 +309,30 @@ Tổng: 48 miễn phí, 12 khóa.
 | B | Giờ đi ngủ | `bed_03`, `lamp_03`, `cushion_03`, `plush_03` |
 | C | Bạn nhỏ trong nhà | `cat_03`, `dog_03`, `basket_03`, `rug_03` |
 
-## 5. Câu hỏi mở
+## 5. Quyết định và câu hỏi mở
+
+### 5.1. Đã chốt (người dùng, 2026-12-28)
+
+| ID | Vấn đề | Quyết định |
+|---|---|---|
+| A-01 | Quy tắc tên cho asset không phải sticker, và cách đánh số mẫu | `bg_<theme>_<name>_<variant>.png`, `ui_<area>_<name>.png`, `atl_<group>`. Mẫu dùng hai chữ số |
+| A-02 | Sticker vừa khóa vừa đang tải hoặc lỗi thì hiện gì | Chỉ hiện đang tải hoặc lỗi. Ảnh tải xong mới hiện huy hiệu video, vì trước đó chạm vào không mở popup (P-07) |
+| A-04 | R-1 so mép dưới nên có thể sai với đồ dài. Ví dụ: cốc đặt dưới sàn, ngay trước **đầu trái** của sofa. Chân cốc không nằm trên hình sofa, mép dưới cốc lại cao hơn mép dưới sofa tới khoảng 200 px, nên sofa che mất phần cốc chồng lên nó | Giữ spec, thử trên máy với art đợt 1 rồi quyết định sau. Giữ đồ dài không quá 1,8 m để giảm lỗi. Nếu thử thấy khó chịu, hướng sửa có thể xét là cho đồ dài so theo đường chân trước. Dev nên tách phần so thứ tự để dễ đổi |
+
+### 5.2. Còn mở
 
 | ID | Câu hỏi | Đề xuất | Chặn gì |
 |---|---|---|---|
-| A-01 | Quy tắc tên cho asset không phải sticker, và cách đánh số mẫu? | `bg_<theme>_<name>_<variant>.png`, `ui_<area>_<name>.png`, `atl_<group>`. Mẫu dùng hai chữ số. Duyệt xong thì thêm vào `CLAUDE.md` | Đặt tên file |
-| A-02 | Sticker vừa khóa vừa đang tải hoặc lỗi thì hiện gì? Spec không nói | Chỉ hiện đang tải hoặc lỗi. Huy hiệu video hiện khi ảnh đã tải xong, vì trước đó chạm vào không mở popup (P-07) | Hiển thị ô khay |
-| A-03 | Duyệt danh sách 20 loại và 3 gói ở mục 4? | Duyệt như trên | Làm art sau đợt 1, không chặn đợt 1 |
-| A-04 | R-1 so mép dưới nên có thể sai với đồ dài. Ví dụ: cốc đặt dưới sàn, ngay trước **đầu trái** của sofa. Chân cốc không nằm trên hình sofa, mép dưới cốc lại cao hơn mép dưới sofa tới khoảng 200 px, nên sofa che mất phần cốc chồng lên nó | Giữ spec, thử trên máy với art đợt 1. Nếu khó chịu thì sửa spec để đồ dài so theo đường chân trước. Trước mắt giữ đồ dài không quá 1,8 m để giảm lỗi | Không chặn, nhưng dev nên tách phần so thứ tự để dễ đổi |
+| A-03 | Duyệt danh sách 20 loại và 3 gói ở mục 4? | Duyệt như mục 4 | Làm art sau đợt 1, không chặn đợt 1 |
 
 ## BÀN GIAO
-- Đã làm: Style guide dùng chung cho cả game; quy chuẩn và prompt cho 14 asset đợt 1 (10 sticker, 1 background, 3 dấu hiệu khay); đề xuất 20 loại đồ và 3 gói khóa cho MVP. Chưa tạo ảnh.
+- Đã làm: Style guide dùng chung cho cả game; quy chuẩn và prompt cho 14 asset đợt 1 (10 sticker, 1 background, 3 dấu hiệu khay); đề xuất 20 loại đồ và 3 gói khóa cho MVP. Ghi quyết định A-01, A-02, A-04 người dùng chốt ngày 2026-12-28. Chưa tạo ảnh.
 - File: `docs/drag-sticker/art.md`
 - Role sau cần:
   - **Người dùng hoặc artist:** kiểm tra license thương mại của công cụ tạo ảnh **trước khi** tạo ảnh dùng trong game, gồm gói đang dùng, quyền dùng ảnh trong game có quảng cáo và quyền dùng ảnh để train style. Không dùng ảnh từ gói free của Scenario hoặc Recraft. Lưu công cụ, gói, ngày tạo và prompt của từng ảnh. Tạo 10 sticker, chọn style rồi mới làm tiếp.
   - **`unity-developer`:** pivot `(W/2, 4 px)` là chân sticker. Nhóm R-3 gán theo kind (mục 2.1). Bóng tách khỏi ảnh, phải mờ cùng sticker và không tính vào phần nhìn thấy. uGUI `Image` không tự canh theo pivot của sprite. Trong lúc chờ art, dùng hình tạm đúng tên, kích thước và pivot. Hình báo sticker đang được chọn (AC-35) chưa có ở đây, thuộc `select-move`; tạm dùng dấu hiệu đơn giản.
-  - **`qa-tester`:** art đợt 1 đủ ba nhóm R-3 để thử AC-37 đến AC-43, AC-77, AC-78. Thêm tình huống ở A-04.
-  - **`docs-writer`:** A-02 và A-04 nếu người dùng chốt thay đổi spec.
-- Câu hỏi còn mở: A-01, A-02, A-03, A-04.
+    Ô khay hiện dấu hiệu theo A-02. Tách phần so thứ tự của R-1 để dễ đổi sau khi thử A-04.
+  - **`qa-tester`:** art đợt 1 đủ ba nhóm R-3 để thử AC-37 đến AC-43, AC-77, AC-78. Thử thêm tình huống ở A-04 trên máy và ghi lại kết quả để người dùng quyết định.
+  - **`docs-writer`:** thêm A-02 vào spec vì spec chưa nói tới trường hợp này. A-04 giữ nguyên spec, chỉ sửa nếu người dùng quyết định đổi sau khi thử trên máy.
+  - **Phiên chính hoặc người dùng:** thêm quy tắc tên A-01 vào `CLAUDE.md`. Role Art không sửa file đó.
+- Câu hỏi còn mở: A-03 (20 loại đồ và 3 gói).

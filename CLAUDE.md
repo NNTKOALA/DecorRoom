@@ -28,6 +28,7 @@ BẮT BUỘC đọc `docs/CodingConvention.md` trước khi tạo hoặc sửa C
 - Nội dung game nằm trong `Assets/_Project/` (`Scripts`, `Prefabs`, `Scenes`, `Art`...). Đường dẫn `Assets/Prefabs/...` trong convention hiểu là `Assets/_Project/Prefabs/...`.
 - KHÔNG dùng toán tử ternary. Quy tắc này thay cho dòng "Prefer ternary" ở mục 2 của convention.
 - Mirror sticker không dùng scale âm (mục 4.1): dùng `SpriteRenderer.flipX`, hoặc xoay trục Y nếu là uGUI `Image` vì `Image` không có `flipX`.
+- Tên file art: sticker `stk_<theme>_<kind>_<variant>.png`, background `bg_<theme>_<name>_<variant>.png`, UI `ui_<area>_<name>.png`, atlas `atl_<group>`. `<variant>` là hai chữ số, ví dụ `01`.
 
 ## Luồng làm việc
 

@@ -20,6 +20,7 @@ Ký hiệu: ✅ đã tự thử · 📄 chỉ đọc từ trang giới thiệu.
 ## Đặt sticker ✅
 
 - Chạm: sticker vào giữa phòng và được chọn luôn.
+- Chạm liên tục một sticker: các bản sau vào vị trí ngẫu nhiên trong khu vực đặt sticker (người dùng quan sát, 2026-12-28).
 - Kéo: sticker **nổi phía trên ngón tay** nên không bị che, và hiện đúng kích thước trong phòng.
 - Thả ra ngoài phòng, trên nền trời: **sticker vẫn nằm ở đó**, không bị hủy.
 - Một sticker lấy được nhiều lần, khay không hết.

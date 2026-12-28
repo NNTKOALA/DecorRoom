@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Stickers
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Stickers
+  m_GUID: e257162e28f63e14e89403bc6193bd5f
+  m_SerializeEntries:
+  - m_GUID: 4504ac9552e19474d82b42f83fa2bc78
+    m_Address: stk_cozy_armchair_01
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 52afb0075e57eb848be4053b1a4f8605
+    m_Address: stk_cozy_cake_01
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 7577818123137664a9d844cd549052f2
+    m_Address: stk_cozy_plant_01
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 7b5be74c95c55774a8b13e93b6f0ac9b
+    m_Address: stk_cozy_cat_01
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 842feff5a929396448577cd66eee2f00
+    m_Address: stk_cozy_mug_01
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 92bfafc25dd50c84182d93bf4cda09bf
+    m_Address: stk_cozy_rug_01
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: b919c3e0b16c2254880405534c41128d
+    m_Address: stk_cozy_lamp_01
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: c26e4528e4c6ae342b42582f41a042f7
+    m_Address: stk_cozy_clock_01
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: e2ac400da5b7c004581f144deacf0ec2
+    m_Address: stk_cozy_painting_01
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: fe4d660b6ad1f7d409de123ac7ae9211
+    m_Address: stk_cozy_sofa_01
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 8d8e498ab985388449e69fdc76512a76, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 7ed3b247d9265104f826b48adda0bab4, type: 2}
+    - {fileID: 11400000, guid: 0b7f8a8590d36464eb3e97c43ffa2e42, type: 2}
+    m_SchemaDisplayOrder:
+    - Stickers_BundledAssetGroupSchema
+    - Stickers_ContentUpdateGroupSchema
+  m_IncludeInBuild: 1
+  m_IncludeInBuildMigrated: 1

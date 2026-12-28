@@ -1,0 +1,20 @@
+{
+    "name": "RoomDecor2D.Editor",
+    "rootNamespace": "RoomDecor2D.Editor",
+    "references": [
+        "RoomDecor2D",
+        "Unity.Addressables",
+        "Unity.ResourceManager"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
