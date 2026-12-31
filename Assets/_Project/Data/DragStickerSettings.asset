@@ -17,3 +17,4 @@ MonoBehaviour:
   liftOffsetDp: 24
   minimumSpacingDp: 48
   cancelOpacity: 0.5
+  touchToleranceDp: 8

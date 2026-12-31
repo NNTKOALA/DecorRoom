@@ -25,3 +25,47 @@ MonoBehaviour:
       y: 0
       width: 2.78
       height: 3.22
+    columnCount: 139
+    visibleCells: 0000000000c0ffffffffff3f0000000000000000000000ffffffffffff0300000000000000000000fcffffffffff1f00000000000000000000e0ffffffffffff0100000000000000000080ffffffffffff0f00000000000000000000fcffffffffff7f00000000000000000000e0ffffffffffff0300000000000000000000ffffffffffff1f00000000000000000000f8ffffffffffff00000000000000000000c0ffffffffffff0f00000000000000000000ffffffffffff7f00000000000000000000f8ffffffffffff03000000000000000000c0ffffffffffff1f00000000000000000000feffffffffffff00000000000000000000f0ffffffffffff0700000000000000000080ffffffffffff7f00000000000000000000feffffffffffff03000000000000000000f0ffffffffffff1f00000000000000000080ffffffffffffff00000000000000000000fcffffffffffff07000000000000000000e0ffffffffffff3f00000000000000000000ffffffffffffff03000000000000000000fcffffffffffff1f000000000000000000e0ffffffffffffff00000000000000000000ffffffffffffff07000000000000000000f8ffffffffffff3f000000000000000000c0ffffffffffffff01000000000000000000feffffffffffff1f000000000000000000f8ffffffffffffff000000000000000000c0ffffffffffffff07000000000000000000feffffffffffff3f000000000000000000f0ffffffffffffff01000000000000000080ffffffffffffff0f000000000000000000fcffffffffffffff000000000000000000f0ffffffffffffff07000000000000000080ffffffffffffff3f000000000000000000fcffffffffffffff010000000000000000e0ffffffffffffff0f000000000000000000ffffffffffffff7f000000000000000000f8ffffffffffffff070000000000000000e0ffffffffffffff3f000000000000000000ffffffffffffffff010000000000000000f8ffffffffffffff0f0000000000000000c0ffffffffffffff7f000000000000000000feffffffffffffff030000000000000000f0ffffffffffffff3f0000000000000000c0ffffffffffffffff010000000000000000feffffffffffffff0f0000000000000000f0ffffffffffffff7f000000000000000080ffffffffffffffff030000000000000000fcffffffffffffff1f0000000000000000e0ffffffffffffffff010000000000000080ffffffffffffffff0f0000000000000000fcffffffffffffff7f0000000000000000e0ffffffffffffffff030000000000000000ffffffffffffffff1f0000000000000000f8ffffffffffffffff0000000000000000c0ffffffffffffffff0f0000000000000000ffffffffffffffff7f0000000000000000f8ffffffffffffffff0300000000000000c0ffffffffffffffff1f0000000000000000feffffffffffffffff0000000000000000f0ffffffffffffffff070000000000000080ffffffffffffffff7f0000000000000000feffffffffffffffff0300000000000000f0ffffffffffffffff1f0000000000000080ffffffffffffffffff0000000000000000fcffffffffffffffff0700000000000000e0ffffffffffffffff3f0000000000000000ffffffffffffffffff0300000000000000f8ffffffffffffffff0f00000000000000c0ffffffffffffffff7f0000000000000000fcffffffffffffffff010000000000000080ffffffffffffffff03000000000000000000c0ffffffffff010000000000000000000000ffffffffff1f0000000000000000000000f8ffffffffff0000000000000000000000e0ffffffffff0f0000000000000000000000ffffffffff7f0000000000000000000000fcffffffffff070000000000000000f0ffffffffffffff3f0000000000000000fcffffffffffffffff0300000000000000f8ffffffffffffffff1f00000000000000f8ffffffffffffffffff00000000000000f0ffffffffffffffffff0f000000000000e0ffffffffffffffffff7f000000000000c0ffffffffffffffffffff03000000000000ffffffffffffffffffffffff0700000000feffffffffffffffffffffffff03000000f8ffffffffffffffffffffffffff010000e0ffffffffffffffffffffffffff3f000080ffffffffffffffffffffffffffff0f0000feffffffffffffffffffffffffffff0100f8ffffffffffffffffffffffffffff1f00c0ffffffffffffffffffffffffffffff0300ffffffffffffffffffffffffffffff3f00fcffffffffffffffffffffffffffffff07e0ffffffffffffffffffffffffffffff7f80ffffffffffffffffffffffffffffffff07fcffffffffffffffffffffffffffffff7fe0ffffffffffffffffffffffffffffffff87ffffffffffffffffffffffffffffffff3ffcffffffffffffffffffffffffffffffffe3ffffffffffffffffffffffffffffffff3ffffffffffffffffffffffffffffffffffff9ffffffffffffffffffffffffffffffffdffffffffffffffffffffffffffffffffffffefffffffffffffffffffffffffffffffff7ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffdffffffffffffffffffffffffffffffffffffeffffffffffffffffffffffffffffffffe7ffffffffffffffffffffffffffffffff3ffffffffffffffffffffffffffffffffffff1ffffffffffffffffffffffffffffffff8fffffffffffffffffffffffffffffffff7ff8ffffffffffffffffffffffffffffffff83ffffffffffffffffffffffffffffffff0ff8ffffffffffffffffffffffffffffff7fc0ffffffffffffffffffffffffffffffff03f8ffffffffffffffffffffffffffffff0f80ffffffffffffffffffffffffffffff7f00f8ffffffffffffffffffffffffffffff0180ffffffffffffffffffffffffffffff0700f0ffffffffffffffffffffffffffff3f0000feffffffffffffffffffffffffffff0000e0ffffffffffffffffffffffffffff030000f8ffffffffffffffffffffffffff0f000000feffffffffffffffffffffffff3f00000080ffffffffffffffffffffffffff0000000080ffffffffffffffffffffffff01000000000080ffffffffffffffffffff07000000000000fcffffffffffffffffff0f000000000000c0ffffffffffffffffff1f00000000000000feffffffffffffffff3f00000000000000f0ffffffffffffffff3f0000000000000000ffffffffffffffff3f0000000000000000f8ffffffffffffff1f0000000000000000c0ffffffffff7f0000000000000000000000fcffffffffff0100000000000000000000e0ffffffffff0f0000000000000000000000feffffffff3f0000000000000000000000f0ffffffffff010000000000000000000000ffffffffff070000000000000000000000f8ffffffff3f000000000000000000000080ffffffffff000000000000000000000000f8ffffffff070000000000000000000000c0ffffffff1f000000000000000000000000fcffffff7f000000000000000000000000c0ffffffff01000000000000000000000000feffffff0f000000000000000000000000e0ffffff3f00000000000000000000000000feffffff00000000000000000000000000e0ffffff0300000000000000000000000000feffff0f00000000000000000000000000c0ffff3f0000000000000000000000000000fcff7f000000000000000000000000000080ffff010000000000000000000000000000f0ff01000000000000000000000000000000fc010000000000000000y
+    outline:
+    - {x: 0.47, y: 0}
+    - {x: 0.52, y: 0.06}
+    - {x: 0.74, y: 1.38}
+    - {x: 0.73, y: 1.43}
+    - {x: 0.68, y: 1.47}
+    - {x: 0.43, y: 1.47}
+    - {x: 0.5, y: 1.62}
+    - {x: 0.53, y: 1.75}
+    - {x: 0.87, y: 1.76}
+    - {x: 1.18, y: 1.89}
+    - {x: 1.3, y: 2}
+    - {x: 1.37, y: 2.12}
+    - {x: 1.39, y: 2.33}
+    - {x: 1.31, y: 2.51}
+    - {x: 1.12, y: 2.67}
+    - {x: 0.83, y: 2.77}
+    - {x: 0.49, y: 2.77}
+    - {x: 0.4, y: 2.96}
+    - {x: 0.25, y: 3.13}
+    - {x: 0.08, y: 3.21}
+    - {x: -0.08, y: 3.21}
+    - {x: -0.2, y: 3.16}
+    - {x: -0.34, y: 3.04}
+    - {x: -0.48, y: 2.8}
+    - {x: -0.53, y: 2.63}
+    - {x: -0.79, y: 2.63}
+    - {x: -0.93, y: 2.6}
+    - {x: -1.09, y: 2.54}
+    - {x: -1.26, y: 2.42}
+    - {x: -1.37, y: 2.25}
+    - {x: -1.39, y: 2.06}
+    - {x: -1.31, y: 1.87}
+    - {x: -1.14, y: 1.72}
+    - {x: -0.84, y: 1.61}
+    - {x: -0.49, y: 1.61}
+    - {x: -0.43, y: 1.49}
+    - {x: -0.43, y: 1.47}
+    - {x: -0.68, y: 1.47}
+    - {x: -0.73, y: 1.42}
+    - {x: -0.51, y: 0.04}
+    - {x: -0.47, y: 0}

@@ -3,6 +3,7 @@
     "rootNamespace": "RoomDecor2D.Tests",
     "references": [
         "RoomDecor2D",
+        "RoomDecor2D.Editor",
         "UnityEngine.TestRunner",
         "UnityEditor.TestRunner"
     ],

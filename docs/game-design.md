@@ -32,7 +32,7 @@ Ngoài MVP: Puzzle mode, ngày/đêm, sticker gắn theo đồ nội thất, mua
 ### Hướng thao tác (học từ lần chơi thử)
 
 - Phòng góc nhìn isometric, chiếm nửa trên màn hình. Khay sticker ở nửa dưới, dễ chạm bằng ngón cái.
-- Khi kéo, sticker nổi phía trên ngón tay để không bị che.
+- Khi kéo sticker từ khay, sticker nổi phía trên ngón tay để không bị che. Khi kéo sticker đã đặt trong phòng thì không nổi, giữ nguyên chỗ ngón tay đang nắm (SM-04 trong `docs/select-move/flow.md`).
 - Nút chỉnh sửa nằm quanh sticker đang chọn và tự tránh mép màn hình.
 - Kéo sticker đã đặt xuống khay để xóa, mờ đi để báo trước.
 - Nút đổi lớp chỉ hiện khi sticker chồng nhau.
@@ -43,9 +43,9 @@ Ngoài MVP: Puzzle mode, ngày/đêm, sticker gắn theo đồ nội thất, mua
 |---|---|---|---|
 | 1 | `drag-sticker` | Chạm hoặc kéo sticker từ khay vào phòng | Có |
 | 1b | `hold-hint` | Hướng dẫn "nhấn giữ để kéo" cho lần chơi đầu (người dùng duyệt 2026-12-28) | Có |
-| 2 | `select-move` | Chọn, di chuyển, chọn sticker bên dưới | Có |
+| 2 | `select-move` | Chọn, di chuyển, chọn sticker bên dưới, kéo xuống khay để xóa | Có |
 | 3 | `transform-sticker` | Resize, mirror (không xoay, theo D-08) | Có |
-| 4 | `edit-sticker` | Đổi lớp, đổi mẫu, xóa | Có |
+| 4 | `edit-sticker` | Đổi lớp, đổi mẫu, nút xóa | Có |
 | 5 | `undo` | Hoàn tác | Có |
 | 6 | `save-room` | Tự lưu và mở lại | Có |
 | 7 | `zoom-pan` | Zoom, pan phòng | Có |
@@ -109,6 +109,6 @@ Ràng buộc vì có trẻ em, từ chính sách Families (https://support.googl
 | D-06 | Chọn nhóm tuổi nào trên Google Play? | 9-12 trở lên. Muốn nhận cả trẻ 8 tuổi thì phải chọn thêm nhóm 6-8 | 10 |
 | D-07 | Đóng quảng cáo sớm sau 5 giây thì có được thưởng không? | Không, nhưng được xem lại ngay. Phải ghi rõ trước khi xem | 10 |
 | D-08 | Có cho xoay tự do không? | Không trong MVP: đồ isometric xoay nghiêng sẽ lệch phối cảnh với sàn. Mirror đã cho 2 hướng | 3 |
-| D-09 | Thứ tự trước/sau tự tính hay theo lúc đặt? | Tự tính theo vị trí, người chơi chỉnh thêm bằng nút đổi lớp | 1, 4 |
+| D-09 | Thứ tự trước/sau tự tính hay theo lúc đặt? | Đặt sticker từ khay thì tự tính theo vị trí. Di chuyển sticker đã đặt thì sticker vừa kéo nằm trên cùng sau khi thả (người dùng chốt 2026-12-30, SP-02 trong `docs/select-move/flow.md`). Người chơi chỉnh thêm bằng nút đổi lớp | 1, 4 |
 | D-10 | Undo mấy bước? | 20 bước. Game gốc chỉ có 1, đây là chỗ mình làm tốt hơn | 5 |
 | D-11 | Đổi mẫu, đổi màu hay cả hai? | MVP chỉ đổi mẫu. Đổi màu theo từng phần cần art tách lớp, khó làm với ảnh AI | 4 |

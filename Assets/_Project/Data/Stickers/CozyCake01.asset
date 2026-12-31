@@ -25,3 +25,31 @@ MonoBehaviour:
       y: 0
       width: 1.82
       height: 1.69
+    columnCount: 91
+    visibleCells: 00000000fcffff0100000000000080ffffffff030000000000c0ffffffffff0100000000e0ffffffffffff00000000e0ffffffffffff3f000000c0ffffffffffffff07000080ffffffffffffffff000000ffffffffffffffff1f0000fcffffffffffffffff0100f8ffffffffffffffff3f00e0ffffffffffffffffff0380ffffffffffffffffff3f00feffffffffffffffffff03f8ffffffffffffffffff3fe0ffffffffffffffffffff83ffffffffffffffffffff3ffcfffffffffffffffffffff1ffffffffffffffffffff9ffffffffffffffffffffffffefffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffdffffffffffffffffffffe7ffffffffffffffffffff3ffefffffffffffffffffffff0ffffffffffffffffffff07ffffffffffffffffffff1ff8ffffffffffffffffffffc0ffffffffffffffffffff07feffffffffffffffffff3ff0ffffffffffffffffffff81ffffffffffffffffffff0ffcffffffffffffffffff7fe0ffffffffffffffffffff03ffffffffffffffffffff1ff8ffffffffffffffffffffc0ffffffffffffffffffff07feffffffffffffffffff3ff0ffffffffffffffffffff81ffffffffffffffffffff0ffcffffffffffffffffff7fe0ffffffffffffffffffff03ffffffffffffffffffff1ff8ffffffffffffffffffffc0ffffffffffffffffffff07feffffffffffffffffff3ff0ffffffffffffffffffff81ffffffffffffffffffff0ffcffffffffffffffffff7fe0ffffffffffffffffffff03ffffffffffffffffffff1ff8ffffffffffffffffffffc0ffffffffffffffffffff07feffffffffffffffffff3ff0ffffffffffffffffffff01ffffffffffffffffffff07f0ffffffffffffffffff1f00feffffffffffffffff3f00c0ffffffffffffffff7f0000f8ffffffffffffffff000000ffffffffffffffff010000e0ffffffffffffff03000000fcffffffffffff0700000080ffffffffffff0f00000000f0ffffffffff1f0000000000feffffffff3f0000000000c0ffffffff7f000000000000f8ffffffff00000000000000ffffffff01000000000000e0ffffff0300000000000000fcffff1f00000000000000e0ffff7f0000000000000000feffff0300000000000000e0ffff0f0000000000000000ffff3f0000000000000000f0ffff000000000000000000ffff030000000000000000e0ff0f000000000000000000fc1f000000000000000000001f0000000000y
+    outline:
+    - {x: 0.17, y: 0}
+    - {x: 0.41, y: 0.04}
+    - {x: 0.64, y: 0.12}
+    - {x: 0.77, y: 0.2}
+    - {x: 0.87, y: 0.31}
+    - {x: 0.91, y: 0.41}
+    - {x: 0.91, y: 0.52}
+    - {x: 0.85, y: 0.63}
+    - {x: 0.85, y: 1.19}
+    - {x: 0.81, y: 1.24}
+    - {x: 0.3, y: 1.48}
+    - {x: 0.23, y: 1.6}
+    - {x: 0.17, y: 1.65}
+    - {x: 0.07, y: 1.69}
+    - {x: -0.04, y: 1.69}
+    - {x: -0.17, y: 1.63}
+    - {x: -0.26, y: 1.5}
+    - {x: -0.84, y: 1.21}
+    - {x: -0.84, y: 0.64}
+    - {x: -0.91, y: 0.51}
+    - {x: -0.91, y: 0.42}
+    - {x: -0.87, y: 0.31}
+    - {x: -0.78, y: 0.21}
+    - {x: -0.57, y: 0.09}
+    - {x: -0.17, y: 0}

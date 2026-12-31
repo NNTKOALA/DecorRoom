@@ -25,3 +25,33 @@ MonoBehaviour:
       y: 0
       width: 1.82
       height: 1.67
+    columnCount: 91
+    visibleCells: 000000ffff070000000000000080ffffff0700000000000080ffffffff01000000000080ffffffff3f000000000000ffffffffff0f0000000000feffffffffff0000000000f8ffffffffff1f00000000e0ffffffffffff0100000080ffffffffffff1f00000000feffffffffffff01000000f8ffffffffffff1f000000e0ffffffffffffff00000000ffffffffffffff0f000000fcffffffffffff7f000000e0ffffffffffffff03000000ffffffffffffff3f000000f8ffffffffffffff010000c0ffffffffffffff0f000000feffffffffffff7f000000f0ffffffffffffff030000c0ffffffffffffff1f000000feffffffffffffff000000f0ffffffffffffff07000080ffffffffffffffff7f0000fcffffffffffffffff3f00e0ffffffffffffffffff0700ffffffffffffffffff7f00f8ffffffffffffffffff0fc0ffffffffffffffffffff00feffffffffffffffffff0ff0ffffffffffffffffffff80ffffffffffffffffffff0ffcffffffffffffffffffffe0ffffffffffffffffffff07ffffffffffffffffffff7ff8ffffffffffffffffffffc3ffffffffffffffffffff3ffffffffffffffffffffffff9ffffffffffffffffffffcffffffffffffffffffffffffefffffffffffffffffffff7ffffffffffffffffffffbffffffffffffffffffffffffdffffffffffffffffffffefffffffffffffffffffff7ffffffffffffffffffffffffbffffffffffffffffffffdffffffffffffffffffffffffefffffffffffffffffffff7ffffffffffffffffffff9ffffffffffffffffffffffffcffffffffffffffffffffe3ffffffffffffffffffff1fffffffffffffffffffff7ff8ffffffffffffffffffffe3ffffffffffffffffffff0fffffffffffffffffffff3ff8ffffffffffffffffffffc0ffffffffffffffffffff03feffffffffffffffffff0ff0ffffffffffffffffff3f80ffffffffffffffffff7f00fcffffffffffffffffff00e0ffffffffffffffffff0000ffffffffffffffff170000f8ffffffffffffff7f0000c0ffffffffffffffff030000feffffffffffffff1f0000f0ffffffffffffffff000080ffffffffffffffff030000f8ffffffffffffff1f0000c0ffffffffffffff7f000000fcffffffffffffff030000c0ffffffffffffff0f000000feffffffffffff3f000000c0ffffffffffffff00000000fcffffffffffff03000000c0ffffffffffff0700000000f8ffffffffff1f0000000000ffffffffff3f0000000000e0ffffffff3f000000000000f0ffffff3f00000000000000f8ffff0f0000000000000000e0ff01000000000000y
+    outline:
+    - {x: -0.11, y: 0}
+    - {x: 0.09, y: 0.04}
+    - {x: 0.27, y: 0.13}
+    - {x: 0.37, y: 0.26}
+    - {x: 0.39, y: 0.46}
+    - {x: 0.62, y: 0.48}
+    - {x: 0.79, y: 0.58}
+    - {x: 0.86, y: 0.67}
+    - {x: 0.9, y: 0.77}
+    - {x: 0.9, y: 0.98}
+    - {x: 0.85, y: 1.09}
+    - {x: 0.73, y: 1.21}
+    - {x: 0.56, y: 1.28}
+    - {x: 0.43, y: 1.28}
+    - {x: 0.44, y: 1.38}
+    - {x: 0.42, y: 1.43}
+    - {x: 0.33, y: 1.53}
+    - {x: 0.23, y: 1.59}
+    - {x: -0.11, y: 1.67}
+    - {x: -0.36, y: 1.67}
+    - {x: -0.62, y: 1.62}
+    - {x: -0.84, y: 1.5}
+    - {x: -0.91, y: 1.38}
+    - {x: -0.85, y: 0.28}
+    - {x: -0.81, y: 0.2}
+    - {x: -0.64, y: 0.07}
+    - {x: -0.36, y: 0}

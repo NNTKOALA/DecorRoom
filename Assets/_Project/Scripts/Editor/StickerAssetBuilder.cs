@@ -5,15 +5,19 @@ using UnityEngine;
 
 namespace RoomDecor2D.Editor
 {
-    /// <summary>Applies the import settings of docs/drag-sticker/art.md and bakes the visible frame of each sticker.</summary>
+    /// <summary>Applies the import settings of docs/drag-sticker/art.md and bakes the visible part of each sticker.</summary>
     public class StickerAssetBuilder
     {
         private const string MENU_PATH = "RoomDecor2D/Bake Stickers";
         private const string DEFINITION_FILTER = "t:StickerDefinition";
-        private const string VISIBLE_BOUNDS_PATH = "mask.visibleBounds";
-        private const float PIXELS_PER_UNIT = 100f;
+        private const string MASK_PATH = "mask";
         private const int BOTTOM_MARGIN_PIXELS = 4;
         private const byte VISIBLE_ALPHA = 128;
+
+        /// <summary>A cell of the visible grid is visible when at least this many of its pixels are.</summary>
+        private const int CELL_VISIBLE_PIXELS = Constant.STICKER_MASK_CELL_PIXELS * Constant.STICKER_MASK_CELL_PIXELS / 2;
+
+        private readonly StickerOutlineTracer OUTLINE_TRACER = new StickerOutlineTracer();
 
         [MenuItem(MENU_PATH)]
         private static void BakeFromMenu()
@@ -53,12 +57,19 @@ namespace RoomDecor2D.Editor
 
             Texture2D texture = new Texture2D(1, 1);
             texture.LoadImage(File.ReadAllBytes(imagePath));
-            RectInt visibleFrame = FindVisibleFrame(texture.GetPixels32(), texture.width, texture.height);
+            bool[] visiblePixels = FindVisiblePixels(texture.GetPixels32());
             Vector2Int imageSize = new Vector2Int(texture.width, texture.height);
             Object.DestroyImmediate(texture);
 
             ApplyImportSettings(imagePath, imageSize);
-            SaveVisibleBounds(definition, visibleFrame, imageSize);
+            RectInt visibleFrame = FindVisibleFrame(visiblePixels, imageSize);
+            SaveMask(definition, BuildMask(visiblePixels, visibleFrame, imageSize));
+
+            if (OUTLINE_TRACER.CountParts(visiblePixels, imageSize.x, imageSize.y) > 1)
+            {
+                Debug.LogError($"{imagePath}: the visible part must be in one piece to get one outline.", definition);
+                return false;
+            }
 
             if (visibleFrame.yMin != BOTTOM_MARGIN_PIXELS)
             {
@@ -71,16 +82,28 @@ namespace RoomDecor2D.Editor
             return true;
         }
 
-        private RectInt FindVisibleFrame(Color32[] pixels, int width, int height)
+        private bool[] FindVisiblePixels(Color32[] pixels)
         {
-            Vector2Int minimum = new Vector2Int(width, height);
-            Vector2Int maximum = Vector2Int.zero;
+            bool[] visiblePixels = new bool[pixels.Length];
 
             for (int i = 0; i < pixels.Length; i++)
             {
-                if (pixels[i].a >= VISIBLE_ALPHA)
+                visiblePixels[i] = pixels[i].a >= VISIBLE_ALPHA;
+            }
+
+            return visiblePixels;
+        }
+
+        private RectInt FindVisibleFrame(bool[] visiblePixels, Vector2Int imageSize)
+        {
+            Vector2Int minimum = imageSize;
+            Vector2Int maximum = Vector2Int.zero;
+
+            for (int i = 0; i < visiblePixels.Length; i++)
+            {
+                if (visiblePixels[i])
                 {
-                    Vector2Int pixel = new Vector2Int(i % width, i / width);
+                    Vector2Int pixel = new Vector2Int(i % imageSize.x, i / imageSize.x);
                     minimum = Vector2Int.Min(minimum, pixel);
                     maximum = Vector2Int.Max(maximum, pixel + Vector2Int.one);
                 }
@@ -97,7 +120,7 @@ namespace RoomDecor2D.Editor
 
             settings.textureType = TextureImporterType.Sprite;
             settings.spriteMode = (int)SpriteImportMode.Single;
-            settings.spritePixelsPerUnit = PIXELS_PER_UNIT;
+            settings.spritePixelsPerUnit = Constant.STICKER_PIXELS_PER_UNIT;
             settings.spriteAlignment = (int)SpriteAlignment.Custom;
             settings.spritePivot = new Vector2(0.5f, (float)BOTTOM_MARGIN_PIXELS / imageSize.y);
             settings.spriteGenerateFallbackPhysicsOutline = false;
@@ -108,14 +131,47 @@ namespace RoomDecor2D.Editor
             importer.SaveAndReimport();
         }
 
-        private void SaveVisibleBounds(StickerDefinition definition, RectInt visibleFrame, Vector2Int imageSize)
+        private StickerMask BuildMask(bool[] visiblePixels, RectInt visibleFrame, Vector2Int imageSize)
         {
             Vector2 pivot = new Vector2(imageSize.x * 0.5f, BOTTOM_MARGIN_PIXELS);
-            Vector2 position = (visibleFrame.position - pivot) / PIXELS_PER_UNIT;
-            Vector2 size = (Vector2)visibleFrame.size / PIXELS_PER_UNIT;
+            Vector2 position = (visibleFrame.position - pivot) / Constant.STICKER_PIXELS_PER_UNIT;
+            Vector2 size = (Vector2)visibleFrame.size / Constant.STICKER_PIXELS_PER_UNIT;
+            Vector2[] outline = OUTLINE_TRACER.Trace(visiblePixels, imageSize.x, imageSize.y);
 
+            for (int i = 0; i < outline.Length; i++)
+            {
+                outline[i] = (outline[i] - pivot) / Constant.STICKER_PIXELS_PER_UNIT;
+            }
+
+            return new StickerMask(new Rect(position, size), BuildVisibleGrid(visiblePixels, visibleFrame, imageSize.x), outline);
+        }
+
+        /// <summary>Groups the pixels of the visible frame into cells, starting at its lower left corner.</summary>
+        private bool[,] BuildVisibleGrid(bool[] visiblePixels, RectInt visibleFrame, int imageWidth)
+        {
+            int columnCount = Mathf.CeilToInt((float)visibleFrame.width / Constant.STICKER_MASK_CELL_PIXELS);
+            int rowCount = Mathf.CeilToInt((float)visibleFrame.height / Constant.STICKER_MASK_CELL_PIXELS);
+            int[,] pixelCounts = new int[columnCount, rowCount];
+            bool[,] visibleGrid = new bool[columnCount, rowCount];
+
+            for (int i = 0; i < visiblePixels.Length; i++)
+            {
+                if (visiblePixels[i])
+                {
+                    int column = (i % imageWidth - visibleFrame.xMin) / Constant.STICKER_MASK_CELL_PIXELS;
+                    int row = (i / imageWidth - visibleFrame.yMin) / Constant.STICKER_MASK_CELL_PIXELS;
+                    pixelCounts[column, row]++;
+                    visibleGrid[column, row] = pixelCounts[column, row] >= CELL_VISIBLE_PIXELS;
+                }
+            }
+
+            return visibleGrid;
+        }
+
+        private void SaveMask(StickerDefinition definition, StickerMask mask)
+        {
             SerializedObject serializedDefinition = new SerializedObject(definition);
-            serializedDefinition.FindProperty(VISIBLE_BOUNDS_PATH).rectValue = new Rect(position, size);
+            serializedDefinition.FindProperty(MASK_PATH).boxedValue = mask;
             serializedDefinition.ApplyModifiedPropertiesWithoutUndo();
         }
     }

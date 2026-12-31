@@ -12,6 +12,7 @@ namespace RoomDecor2D.Data
         [SerializeField, Min(0f)] private float liftOffsetDp = 24f;
         [SerializeField, Min(0f)] private float minimumSpacingDp = 48f;
         [SerializeField, Range(0f, 1f)] private float cancelOpacity = 0.5f;
+        [SerializeField, Min(0f)] private float touchToleranceDp = 8f;
 
         public float HoldSeconds => holdSeconds;
         public float MoveThresholdPixels => ConvertDpToPixels(moveThresholdDp);
@@ -24,7 +25,10 @@ namespace RoomDecor2D.Data
         /// <summary>Opacity left on a sticker that goes back to the tray when dropped.</summary>
         public float CancelOpacity => cancelOpacity;
 
-        private float ConvertDpToPixels(float dp)
+        /// <summary>A touch this close to the visible part of a sticker in the room still hits it (SM-08).</summary>
+        public float TouchTolerancePixels => ConvertDpToPixels(touchToleranceDp);
+
+        public float ConvertDpToPixels(float dp)
         {
 #if UNITY_EDITOR
             // The Device Simulator counts as a mobile platform and reports the dpi of the simulated phone.

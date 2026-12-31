@@ -84,6 +84,8 @@ Trong lúc kéo, sticker hiện trên mọi sticker khác. Khi thả mới tính
 
 Đặt sticker mới chỉ chèn nó vào, thứ tự giữa các sticker cũ giữ nguyên (P-08).
 
+Thứ tự đang có trong phòng có thể đã bị việc di chuyển sticker làm đổi, vì sticker vừa kéo nằm trên cùng sau khi thả (SP-02 trong `docs/select-move/flow.md`). Cách chèn không đổi: vẫn giữ thứ tự đang có và chèn sticker mới theo các quy tắc ở mục này. Sticker đã kéo lên trên cùng không được giữ chỗ trên cùng trước sticker mới (E-18 của `select-move`).
+
 Khi không có vị trí nào thỏa hết các quy tắc với mọi sticker cũ (P-13):
 
 1. Vẫn giữ thứ tự cũ.
@@ -116,10 +118,10 @@ Mọi giá trị **chốt khi thử máy thật**. Cột gợi ý chỉ để de
 | Tham số | Ý nghĩa | Giá trị | Gợi ý để thử |
 |---|---|---|---|
 | Thời gian giữ | Nhấn yên bao lâu thì sticker bật lên | Chốt khi thử máy thật | 250 ms |
-| Ngưỡng di chuyển | Dùng cho cả trước và sau khi bật lên | Chốt khi thử máy thật | 10 dp |
+| Ngưỡng di chuyển | Dùng cho cả trước và sau khi bật lên. Dùng chung một giá trị với `select-move` (N-01 trong `docs/select-move/flow.md`) | Chốt khi thử máy thật | 10 dp |
 | Khoảng nổi | Từ điểm chạm đến mép dưới sticker | Chốt khi thử máy thật | 24 dp |
 | Khoảng tối thiểu | Khoảng cách tâm nhỏ nhất đến mọi sticker khác khi chạm nhanh đặt ngẫu nhiên (P-20). Đo trên màn hình ở mức zoom hiện tại, như các tham số dp khác. Người dùng đã được báo và không phản đối, xem lại khi làm `zoom-pan` | Chốt khi thử máy thật | 48 dp |
-| Độ mờ khi sắp hủy | Độ đậm còn lại của sticker | Chốt khi thử máy thật | 50% |
+| Độ mờ khi sắp hủy | Độ đậm còn lại của sticker. Dùng chung một giá trị với lúc sắp xóa ở `select-move` (SP-03 trong `docs/select-move/flow.md`) | Chốt khi thử máy thật | 50% |
 
 ## 4. Acceptance criteria
 

@@ -25,3 +25,42 @@ MonoBehaviour:
       y: 0
       width: 1.9
       height: 2.46
+    columnCount: 95
+    visibleCells: 00000000c0ffff010000000000000000feffff0f00000000000000e0ffffff3f00000000000000feffffffff000000000000e0ffffffffff030000000000f8ffffffffff070000000000ffffffffffff0700000000e0ffffffffffff0f00000000f8ffffffffffff1f00000000ffffffffffffff1f000000c0ffffffffffffff1f000000f0ffffffffffffff3f000000feffffffffffffff3f000080ffffffffffffffff3f0000e0ffffffffffffffff3f0000f8ffffffffffffffff3f0000fcffffffffffffffff3f0000ffffffffffffffffff1f00c0ffffffffffffffffff1f00f0ffffffffffffffffff1f00fcffffffffffffffffff1f00feffffffffffffffffff0f80ffffffffffffffffffff0fc0ffffffffffffffffffff0ff0ffffffffffffffffffff07f8ffffffffffffffffffff07feffffffffffffffffffff03ffffffffffffffffffffffc1ffffffffffffffffffffffe1fffffffffffffffffffffff0fffffffffffffffffffffffcffffffffffffffffffff7ffeffffffffffffffffffff3fffffffffffffffffffffffdfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7fffffffffffffffffffffff9fffffffffffffffffffffffcfffffffffffffffffffffffe7ffffffffffffffffffffffe3fffffffffffffffffffffff0ffffffffffffffffffff7ff0ffffffffffffffffffff3ff8ffffffffffffffffffff0ffcffffffffffffffffffff07fcffffffffffffffffffff01fcffffffffffffffffffff00feffffffffffffffffff3f00feffffffffffffffffff0f00ffffffffffffffffffff0700ffffffffffffffffffff0100ffffffffffffffffff7f0000ffffffffffffffffff3f0080ffffffffffffffffff0f00e0ffffffffffffffffff0f00f0ffffffffffffffffff0700fcffffffffffffffffff0700feffffffffffffffffff0300ffffffffffffffffffff03c0ffffffffffffffffffff01e0ffffffffffffffffffff00f0ffffffffffffffffff7f00f8ffffffffffffffffff3f00feffffffffffffffffff3f00ffffffffffffffffffff1f80ffffffffffffffffffff0fc0ffffffffffffffffffff07e0ffffffffffffffffffff03f0ffffffffffffffffffff01f8ffffffffffffffffffff00f8ffffffffffffffffff7f00fcffffffffffffffffff1f00feffffffffffffffffff0f00ffffffffffffffffffff0700ffffffffffffffffffff0380ffffffffffffffffffff00c0ffffffffffffffffff7f00c0ffffffffffffffffff3f00e0ffffffffffffffffff0f00f0ffffffffffffffffff0700f0ffffffffffffffffff0100f8ffffffffffffffffff0000fcffffffffffffffff7f0000feffffffffffffffff3f0000ffffffffffffffffff1f0080ffffffffffffffffff0f00c0ffffffffffffffffff0700c0ffffffffffffffffff0300e0ffffffffffffffffff0000f0ffffffffffffffff7f0000f8ffffffffffffffff3f0000fcffffffffffffffff1f0000feffffffffffffffff0f0000ffffffffffffffffff070080ffffffffffffffffff0300c0ffffffffffffffffff0100c0ffffffffffffffffff0000e0ffffffffffffffff3f0000f0fffffcffff7ffeff1f0000f8ff3fe0ffff03feff0f0000fcff0f00fc0300feff070000feff0100000000fcff030000ff7f0000000000fcff010080ff1f0000000000fcff0000c0ff070000000000fc7f0000c0ff010000000000fc3f0000e03f000000000000f80f0000f00f000000000000f8070000f003000000000000f8010000f000000000000000780000y
+    outline:
+    - {x: 0.12, y: 0}
+    - {x: 0.4, y: 0.07}
+    - {x: 0.62, y: 0.19}
+    - {x: 0.83, y: 0.41}
+    - {x: 0.93, y: 0.63}
+    - {x: 0.95, y: 0.73}
+    - {x: 0.94, y: 0.99}
+    - {x: 0.85, y: 1.22}
+    - {x: 0.77, y: 1.32}
+    - {x: 0.83, y: 1.45}
+    - {x: 0.84, y: 1.68}
+    - {x: 0.77, y: 1.86}
+    - {x: 0.72, y: 2.39}
+    - {x: 0.68, y: 2.45}
+    - {x: 0.61, y: 2.46}
+    - {x: 0.33, y: 2.22}
+    - {x: 0.08, y: 2.27}
+    - {x: -0.09, y: 2.27}
+    - {x: -0.32, y: 2.22}
+    - {x: -0.56, y: 2.43}
+    - {x: -0.65, y: 2.46}
+    - {x: -0.7, y: 2.43}
+    - {x: -0.72, y: 2.37}
+    - {x: -0.77, y: 1.86}
+    - {x: -0.84, y: 1.67}
+    - {x: -0.84, y: 1.52}
+    - {x: -0.77, y: 1.31}
+    - {x: -0.87, y: 1.18}
+    - {x: -0.94, y: 0.98}
+    - {x: -0.95, y: 0.74}
+    - {x: -0.93, y: 0.64}
+    - {x: -0.8, y: 0.37}
+    - {x: -0.69, y: 0.25}
+    - {x: -0.54, y: 0.14}
+    - {x: -0.4, y: 0.07}
+    - {x: -0.19, y: 0.01}

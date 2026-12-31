@@ -8,7 +8,6 @@ namespace RoomDecor2D.Room
     {
         [SerializeField] private SpriteRenderer bodyRenderer;
         [SerializeField] private SpriteRenderer shadowRenderer;
-        [SerializeField] private LineRenderer selectionMark;
 
         private float shadowOpacity;
 
@@ -17,12 +16,18 @@ namespace RoomDecor2D.Room
         /// <summary>Center of the visible part, white outline included (P-14).</summary>
         public Vector2 Center => (Vector2)transform.position + Definition.Mask.VisibleBounds.center;
 
+        public Sprite Sprite => bodyRenderer.sprite;
+
+        /// <summary>Opacity set by SetOpacity.</summary>
+        public float Opacity => bodyRenderer.color.a;
+
+        public int SortingLayerId => bodyRenderer.sortingLayerID;
+
         private void Awake()
         {
 #if UNITY_EDITOR
             Debug.Assert(bodyRenderer != null, $"{name}: bodyRenderer is not assigned.");
             Debug.Assert(shadowRenderer != null, $"{name}: shadowRenderer is not assigned.");
-            Debug.Assert(selectionMark != null, $"{name}: selectionMark is not assigned.");
 #endif
             shadowOpacity = shadowRenderer.color.a;
         }
@@ -32,9 +37,25 @@ namespace RoomDecor2D.Room
             Definition = definition;
             bodyRenderer.sprite = sprite;
             shadowRenderer.sprite = sprite;
-            FitSelectionMark();
-            SetSelected(false);
             SetOpacity(1f);
+        }
+
+        /// <summary>True on the visible part of the image, even where another sticker covers it.</summary>
+        public bool IsVisibleAt(Vector2 worldPoint)
+        {
+            return Definition.Mask.Contains(worldPoint - (Vector2)transform.position);
+        }
+
+        /// <summary>Distance to the visible part, or infinity when it is more than the maximum.</summary>
+        public float FindDistance(Vector2 worldPoint, float maximumDistance)
+        {
+            return Definition.Mask.FindDistance(worldPoint - (Vector2)transform.position, maximumDistance);
+        }
+
+        /// <summary>True when visible parts of both stickers are at the same place, whichever is in front.</summary>
+        public bool Overlaps(Sticker other)
+        {
+            return Definition.Mask.Overlaps(other.Definition.Mask, other.transform.position - transform.position);
         }
 
         public void MoveCenterTo(Vector2 center)
@@ -47,11 +68,6 @@ namespace RoomDecor2D.Room
         {
             SetRendererOpacity(bodyRenderer, opacity);
             SetRendererOpacity(shadowRenderer, shadowOpacity * opacity);
-        }
-
-        public void SetSelected(bool isSelected)
-        {
-            selectionMark.enabled = isSelected;
         }
 
         public void SetSortingLayer(string sortingLayerName)
@@ -71,16 +87,6 @@ namespace RoomDecor2D.Room
             Color color = spriteRenderer.color;
             color.a = opacity;
             spriteRenderer.color = color;
-        }
-
-        private void FitSelectionMark()
-        {
-            //TODO: temporary frame. The real mark belongs to select-move and is not designed yet.
-            Rect frame = Definition.Mask.VisibleBounds;
-            selectionMark.SetPosition(0, new Vector3(frame.xMin, frame.yMin));
-            selectionMark.SetPosition(1, new Vector3(frame.xMin, frame.yMax));
-            selectionMark.SetPosition(2, new Vector3(frame.xMax, frame.yMax));
-            selectionMark.SetPosition(3, new Vector3(frame.xMax, frame.yMin));
         }
     }
 }
